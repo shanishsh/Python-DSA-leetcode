@@ -6,7 +6,6 @@ def  check(s):
         return -1
 
 x=check("abbabcb")
-
 print(x)
 
 
