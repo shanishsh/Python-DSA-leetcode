@@ -9,8 +9,6 @@
 ### 3884 First matching character from both ends
 
 
-
-
 # Rank 4,740,824
 # 4,634,205
 # 4,529,941
