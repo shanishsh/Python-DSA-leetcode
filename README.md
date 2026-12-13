@@ -8,7 +8,7 @@
 ### 36 Valid sudoku
 ### 3884 First matching character from both ends
 ### 1394 find lucky integer in an array
-
+### 3903 smallest stable index I
 
 
 # Rank 4,740,824
